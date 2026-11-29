@@ -3,7 +3,7 @@
   E.E.S.T. N° 1 "Eduardo Ader" -- Vicente López
   Curso: 5° Año 3°
   Profesor: Prof. York
-  Estudiantes: Ian Quiroga, Santino Laudati y Dante Iglesias
+  Estudiante: Ian Quiroga - 5to 3ra
   Archivo: main.cpp
   Objetivo: Calcular el area de un circulo mediante funciones modulares
             y simular una diana de tiro en ASCII.
@@ -27,7 +27,7 @@ int main() {
     // ====================================================================
     cout << "=====================================================" << endl;
     cout << " CALCULADORA DE AREA MODULAR - ESTUDIANTES:          " << endl;
-    cout << " Ian Quiroga, Santino Laudati y Dante Iglesias       " << endl;
+    cout << " Ian Quiroga - 5to 3ra                               " << endl;
     cout << "=====================================================" << endl;
 
     cout << "=> Ingrese el radio del circulo/diana (en cm): ";

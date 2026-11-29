@@ -4,11 +4,9 @@ Programa modular en C++ que calcula el área de un círculo (A = π · r²) medi
 
 **E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-- Ian Quiroga – desarrollo de la función y pruebas
-- Santino Laudati – informe APA v7 y cuestionario
-- Dante Iglesias – diagrama de flujo, capturas y repositorio
+Ian Quiroga – 5.º 3.ª
 
 ## Compilar y ejecutar
 
