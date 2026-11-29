@@ -8,6 +8,8 @@ Programa modular en C++ que calcula el área de un círculo (A = π · r²) medi
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Compilar y ejecutar
 
 ```powershell

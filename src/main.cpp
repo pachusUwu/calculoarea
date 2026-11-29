@@ -4,6 +4,7 @@
   Curso: 5° Año 3°
   Profesor: Prof. York
   Estudiante: Ian Quiroga - 5to 3ra
+  GitHub: pachusUwu (nombre visible: IanQuiroga)
   Archivo: main.cpp
   Objetivo: Calcular el area de un circulo mediante funciones modulares
             y simular una diana de tiro en ASCII.

@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual documenta la arquitectura modular del programa **calculoarea**, que calcula el área de un círculo (A = π · r²) y dibuja una diana ASCII según el radio. Explica los módulos, sus contratos (parámetros y retorno), cómo compilar y cómo extender el programa.
