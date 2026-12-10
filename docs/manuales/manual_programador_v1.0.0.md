@@ -75,6 +75,8 @@ double calcularAreaCirculo(double r) {
 
 # 6. Compilación y ejecución
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `calculoarea` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ src/main.cpp -o src/area.exe
 .\src\area.exe
